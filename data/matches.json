@@ -1,27 +1,15 @@
 {
-  "generated_at": "2026-12-04T03:36:01+02:00",
+  "generated_at": "2026-12-05T10:37:52+02:00",
   "week_start": "2026-11-30",
   "week_end": "2026-12-06",
-  "week_count": 2,
-  "week_summary": "Pe 4.12. 20.00 Rakkautta etsimässä: Kausi 2, jakso 7\nSu 6.12. 21.00 Pariterapiaa: Jälkipyykki: Kausi 3, jakso 11",
+  "week_count": 0,
+  "week_summary": "",
   "tomorrow_count": 0,
   "tomorrow_summary": "",
-  "next_new_start": "2026-12-04T20:00:00+02:00",
-  "next_new_label": "Rakkautta etsimässä",
-  "next_new_episode": "Kausi 2, jakso 7",
+  "next_new_start": "2026-12-08T20:00:00+02:00",
+  "next_new_label": "Maailmalla",
+  "next_new_episode": "Kausi 8, jakso 6",
   "new_episodes": [
-    {
-      "start": "2026-12-04T20:00+02:00",
-      "label": "Rakkautta etsimässä",
-      "episode": "Kausi 2, jakso 7",
-      "channel": "TLC"
-    },
-    {
-      "start": "2026-12-06T21:00+02:00",
-      "label": "Pariterapiaa: Jälkipyykki",
-      "episode": "Kausi 3, jakso 11",
-      "channel": "TLC"
-    },
     {
       "start": "2026-12-08T20:00+02:00",
       "label": "Maailmalla",
@@ -35,12 +23,6 @@
       "channel": "TLC"
     },
     {
-      "start": "2026-12-13T21:00+02:00",
-      "label": "Pariterapiaa: Jälkipyykki",
-      "episode": "Kausi 3, jakso 12",
-      "channel": "TLC"
-    },
-    {
       "start": "2026-12-15T20:00+02:00",
       "label": "Maailmalla",
       "episode": "Kausi 8, jakso 7",
@@ -51,14 +33,32 @@
       "label": "Rakkautta etsimässä",
       "episode": "Kausi 2, jakso 9",
       "channel": "TLC"
+    },
+    {
+      "start": "2026-12-22T20:00+02:00",
+      "label": "Maailmalla",
+      "episode": "Kausi 8, jakso 8",
+      "channel": "TLC"
+    },
+    {
+      "start": "2026-12-25T20:00+02:00",
+      "label": "Rakkautta etsimässä",
+      "episode": "Kausi 2, jakso 10",
+      "channel": "TLC"
+    },
+    {
+      "start": "2027-01-01T20:00+02:00",
+      "label": "Rakkautta etsimässä",
+      "episode": "Kausi 2, jakso 11",
+      "channel": "TLC"
     }
   ],
   "sources": {
-    "90-paivaa-morsiamena-maailmalla": "8 airings",
+    "90-paivaa-morsiamena-maailmalla": "16 airings",
     "90-paivaa-morsiamena-maailmalla-jalkipyykki": "not listed",
-    "90-paivaa-morsiamena-pariterapiaa": "0 airings",
-    "90-paivaa-morsiamena-pariterapiaa-jalkipyykki": "14 airings",
-    "90-paivaa-morsiamena-rakkautta-etsimassa": "14 airings",
+    "90-paivaa-morsiamena-pariterapiaa": "24 airings",
+    "90-paivaa-morsiamena-pariterapiaa-jalkipyykki": "0 airings",
+    "90-paivaa-morsiamena-rakkautta-etsimassa": "20 airings",
     "90-paivaa-morsiamena-rakkautta-etsimassa-jalkipyykki": "not listed"
   }
 }
