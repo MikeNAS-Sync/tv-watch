@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T11:13:58+02:00",
+  "generated_at": "2026-12-08T13:28:52+02:00",
   "week_start": "2026-12-07",
   "week_end": "2026-12-13",
   "week_count": 3,
   "week_summary": "Ti 8.12. 20.00 Maailmalla: Kausi 8, jakso 6\nPe 11.12. 20.00 Rakkautta etsimässä: Kausi 2, jakso 8\nSu 13.12. 21.00 Pariterapiaa: Jälkipyykki: Kausi 3, jakso 12",
-  "tomorrow_count": 1,
-  "tomorrow_summary": "Ti 8.12. 20.00 Maailmalla: Kausi 8, jakso 6",
+  "tomorrow_count": 0,
+  "tomorrow_summary": "",
   "next_new_start": "2026-12-08T20:00:00+02:00",
   "next_new_label": "Maailmalla",
   "next_new_episode": "Kausi 8, jakso 6",
@@ -72,7 +72,7 @@
     }
   ],
   "sources": {
-    "90-paivaa-morsiamena-maailmalla": "15 airings",
+    "90-paivaa-morsiamena-maailmalla": "17 airings",
     "90-paivaa-morsiamena-maailmalla-jalkipyykki": "not listed",
     "90-paivaa-morsiamena-pariterapiaa": "0 airings",
     "90-paivaa-morsiamena-pariterapiaa-jalkipyykki": "24 airings",
