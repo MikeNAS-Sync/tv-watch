@@ -1,27 +1,15 @@
 {
-  "generated_at": "2026-12-18T08:01:30+02:00",
+  "generated_at": "2026-12-19T07:49:58+02:00",
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
-  "week_count": 2,
-  "week_summary": "Pe 18.12. 20.00 Rakkautta etsimässä: Kausi 2, jakso 9\nSu 20.12. 21.00 Pariterapiaa: Jälkipyykki: Kausi 3, jakso 13",
+  "week_count": 0,
+  "week_summary": "",
   "tomorrow_count": 0,
   "tomorrow_summary": "",
-  "next_new_start": "2026-12-18T20:00:00+02:00",
-  "next_new_label": "Rakkautta etsimässä",
-  "next_new_episode": "Kausi 2, jakso 9",
+  "next_new_start": "2026-12-22T20:00:00+02:00",
+  "next_new_label": "Maailmalla",
+  "next_new_episode": "Kausi 8, jakso 8",
   "new_episodes": [
-    {
-      "start": "2026-12-18T20:00+02:00",
-      "label": "Rakkautta etsimässä",
-      "episode": "Kausi 2, jakso 9",
-      "channel": "TLC"
-    },
-    {
-      "start": "2026-12-20T21:00+02:00",
-      "label": "Pariterapiaa: Jälkipyykki",
-      "episode": "Kausi 3, jakso 13",
-      "channel": "TLC"
-    },
     {
       "start": "2026-12-22T20:00+02:00",
       "label": "Maailmalla",
@@ -32,12 +20,6 @@
       "start": "2026-12-25T20:00+02:00",
       "label": "Rakkautta etsimässä",
       "episode": "Kausi 2, jakso 10",
-      "channel": "TLC"
-    },
-    {
-      "start": "2026-12-27T21:00+02:00",
-      "label": "Pariterapiaa: Jälkipyykki",
-      "episode": "Kausi 3, jakso 14",
       "channel": "TLC"
     },
     {
@@ -62,9 +44,9 @@
   "sources": {
     "90-paivaa-morsiamena-maailmalla": "15 airings",
     "90-paivaa-morsiamena-maailmalla-jalkipyykki": "not listed",
-    "90-paivaa-morsiamena-pariterapiaa": "0 airings",
-    "90-paivaa-morsiamena-pariterapiaa-jalkipyykki": "25 airings",
-    "90-paivaa-morsiamena-rakkautta-etsimassa": "24 airings",
+    "90-paivaa-morsiamena-pariterapiaa": "24 airings",
+    "90-paivaa-morsiamena-pariterapiaa-jalkipyykki": "0 airings",
+    "90-paivaa-morsiamena-rakkautta-etsimassa": "20 airings",
     "90-paivaa-morsiamena-rakkautta-etsimassa-jalkipyykki": "not listed"
   }
 }
