@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T08:45:37+02:00",
+  "generated_at": "2026-12-24T08:54:22+02:00",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "week_count": 2,
   "week_summary": "Pe 25.12. 20.00 Rakkautta etsimässä: Kausi 2, jakso 10\nSu 27.12. 21.00 Pariterapiaa: Jälkipyykki: Kausi 3, jakso 14",
-  "tomorrow_count": 0,
-  "tomorrow_summary": "",
+  "tomorrow_count": 1,
+  "tomorrow_summary": "Pe 25.12. 20.00 Rakkautta etsimässä: Kausi 2, jakso 10",
   "next_new_start": "2026-12-25T20:00:00+02:00",
   "next_new_label": "Rakkautta etsimässä",
   "next_new_episode": "Kausi 2, jakso 10",
@@ -42,7 +42,7 @@
     }
   ],
   "sources": {
-    "90-paivaa-morsiamena-maailmalla": "15 airings",
+    "90-paivaa-morsiamena-maailmalla": "16 airings",
     "90-paivaa-morsiamena-maailmalla-jalkipyykki": "not listed",
     "90-paivaa-morsiamena-pariterapiaa": "0 airings",
     "90-paivaa-morsiamena-pariterapiaa-jalkipyykki": "24 airings",
