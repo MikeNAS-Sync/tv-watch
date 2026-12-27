@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:52:37+02:00",
+  "generated_at": "2026-12-27T08:44:38+02:00",
   "week_start": "2026-12-21",
   "week_end": "2026-12-27",
   "week_count": 0,
@@ -36,11 +36,11 @@
     }
   ],
   "sources": {
-    "90-paivaa-morsiamena-maailmalla": "12 airings",
+    "90-paivaa-morsiamena-maailmalla": "13 airings",
     "90-paivaa-morsiamena-maailmalla-jalkipyykki": "not listed",
-    "90-paivaa-morsiamena-pariterapiaa": "24 airings",
+    "90-paivaa-morsiamena-pariterapiaa": "28 airings",
     "90-paivaa-morsiamena-pariterapiaa-jalkipyykki": "0 airings",
-    "90-paivaa-morsiamena-rakkautta-etsimassa": "20 airings",
+    "90-paivaa-morsiamena-rakkautta-etsimassa": "21 airings",
     "90-paivaa-morsiamena-rakkautta-etsimassa-jalkipyykki": "not listed"
   }
 }
