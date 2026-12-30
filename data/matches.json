@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:48:37+02:00",
+  "generated_at": "2026-12-30T09:29:40+02:00",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
   "week_count": 1,
@@ -14,6 +14,12 @@
       "start": "2027-01-01T20:00+02:00",
       "label": "Rakkautta etsimässä",
       "episode": "Kausi 2, jakso 11",
+      "channel": "TLC"
+    },
+    {
+      "start": "2027-01-05T20:05+02:00",
+      "label": "Maailmalla",
+      "episode": "Kausi 8, jakso 9",
       "channel": "TLC"
     },
     {
