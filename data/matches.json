@@ -1,21 +1,15 @@
 {
-  "generated_at": "2027-01-01T09:46:31+02:00",
+  "generated_at": "2027-01-02T09:22:02+02:00",
   "week_start": "2026-12-28",
   "week_end": "2027-01-03",
-  "week_count": 1,
-  "week_summary": "Pe 1.1. 20.00 Rakkautta etsimässä: Kausi 2, jakso 11",
+  "week_count": 0,
+  "week_summary": "",
   "tomorrow_count": 0,
   "tomorrow_summary": "",
-  "next_new_start": "2027-01-01T20:00:00+02:00",
-  "next_new_label": "Rakkautta etsimässä",
-  "next_new_episode": "Kausi 2, jakso 11",
+  "next_new_start": "2027-01-05T20:05:00+02:00",
+  "next_new_label": "Maailmalla",
+  "next_new_episode": "Kausi 8, jakso 9",
   "new_episodes": [
-    {
-      "start": "2027-01-01T20:00+02:00",
-      "label": "Rakkautta etsimässä",
-      "episode": "Kausi 2, jakso 11",
-      "channel": "TLC"
-    },
     {
       "start": "2027-01-05T20:05+02:00",
       "label": "Maailmalla",
@@ -51,8 +45,8 @@
     "90-paivaa-morsiamena-maailmalla": "15 airings",
     "90-paivaa-morsiamena-maailmalla-jalkipyykki": "not listed",
     "90-paivaa-morsiamena-pariterapiaa": "26 airings",
-    "90-paivaa-morsiamena-pariterapiaa-jalkipyykki": "25 airings",
-    "90-paivaa-morsiamena-rakkautta-etsimassa": "24 airings",
+    "90-paivaa-morsiamena-pariterapiaa-jalkipyykki": "0 airings",
+    "90-paivaa-morsiamena-rakkautta-etsimassa": "20 airings",
     "90-paivaa-morsiamena-rakkautta-etsimassa-jalkipyykki": "not listed"
   }
 }
